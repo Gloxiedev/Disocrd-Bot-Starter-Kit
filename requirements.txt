@@ -1,0 +1,9 @@
+# Core Dependencies
+discord.py>=2.3.2
+python-dotenv>=1.0.0
+
+# Logging
+colorlog==6.7.0
+
+# HTTP Client
+aiohttp==3.8.5

@@ -1,0 +1,381 @@
+2025-09-04 21:17:37,273 - discord_bot - INFO - Loading extensions...
+2025-09-04 21:17:37,279 - discord_bot - INFO - Loaded extension: cogs.fun
+2025-09-04 21:17:37,289 - discord_bot - INFO - Loaded extension: cogs.moderation
+2025-09-04 21:17:37,300 - discord_bot - INFO - Loaded extension: cogs.utility
+2025-09-04 21:17:37,301 - discord_bot - INFO - Syncing commands...
+2025-09-04 21:17:40,915 - discord_bot - INFO - Logged in as Fort Crimson#1619 (ID: 1349755494033526864)
+2025-09-04 21:17:40,916 - discord_bot - INFO - Connected to 2 guild(s)
+2025-09-04 21:17:40,918 - discord_bot - INFO - Bot is ready!
+2025-09-04 21:18:23,663 - discord_bot.moderation - INFO - 2 messages were purged by glox.dev
+2025-09-04 21:20:00,851 - discord_bot - INFO - Loading extensions...
+2025-09-04 21:20:00,872 - discord_bot - INFO - Loaded extension: cogs.fun
+2025-09-04 21:20:00,890 - discord_bot - INFO - Loaded extension: cogs.moderation
+2025-09-04 21:20:00,919 - discord_bot - INFO - Loaded extension: cogs.utility
+2025-09-04 21:20:00,919 - discord_bot - INFO - Syncing commands...
+2025-09-04 21:20:04,344 - discord_bot - INFO - Logged in as Fort Crimson#1619 (ID: 1349755494033526864)
+2025-09-04 21:20:04,345 - discord_bot - INFO - Connected to 2 guild(s)
+2025-09-04 21:20:04,346 - discord_bot - INFO - Bot is ready!
+2025-09-04 21:20:27,850 - discord_bot - ERROR - Error in command 'help': Command raised an exception: AttributeError: 'HybridCommand' object has no attribute 'clean_prefix'
+Traceback (most recent call last):
+  File "/home/user/.local/lib/python3.10/site-packages/discord/ext/commands/core.py", line 235, in wrapped
+    ret = await coro(*args, **kwargs)
+  File "/home/user/Desktop/discord-bot-starter/cogs/utility.py", line 57, in help_command
+    embed = self._format_command_help(cmd)
+  File "/home/user/Desktop/discord-bot-starter/cogs/utility.py", line 98, in _format_command_help
+    embed.add_field(name="Usage", value=f'`{command.clean_prefix}{signature}`', inline=False)
+AttributeError: 'HybridCommand' object has no attribute 'clean_prefix'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/user/.local/lib/python3.10/site-packages/discord/ext/commands/bot.py", line 1350, in invoke
+    await ctx.command.invoke(ctx)
+  File "/home/user/.local/lib/python3.10/site-packages/discord/ext/commands/core.py", line 1029, in invoke
+    await injected(*ctx.args, **ctx.kwargs)  # type: ignore
+  File "/home/user/.local/lib/python3.10/site-packages/discord/ext/commands/core.py", line 244, in wrapped
+    raise CommandInvokeError(exc) from exc
+discord.ext.commands.errors.CommandInvokeError: Command raised an exception: AttributeError: 'HybridCommand' object has no attribute 'clean_prefix'
+2025-09-04 21:21:31,726 - discord_bot - INFO - Loading extensions...
+2025-09-04 21:21:31,736 - discord_bot - INFO - Loaded extension: cogs.fun
+2025-09-04 21:21:31,751 - discord_bot - INFO - Loaded extension: cogs.moderation
+2025-09-04 21:21:31,790 - discord_bot - INFO - Loaded extension: cogs.utility
+2025-09-04 21:21:31,791 - discord_bot - INFO - Syncing commands...
+2025-09-04 21:21:35,112 - discord_bot - INFO - Logged in as Fort Crimson#1619 (ID: 1349755494033526864)
+2025-09-04 21:21:35,112 - discord_bot - INFO - Connected to 2 guild(s)
+2025-09-04 21:21:35,112 - discord_bot - INFO - Bot is ready!
+2025-09-04 21:22:05,533 - discord_bot - ERROR - Error in command 'help': Command raised an exception: AttributeError: 'HybridCommand' object has no attribute 'clean_prefix'
+Traceback (most recent call last):
+  File "/home/user/.local/lib/python3.10/site-packages/discord/ext/commands/core.py", line 235, in wrapped
+    ret = await coro(*args, **kwargs)
+  File "/home/user/Desktop/discord-bot-starter/cogs/utility.py", line 57, in help_command
+    embed = self._format_command_help(cmd)
+  File "/home/user/Desktop/discord-bot-starter/cogs/utility.py", line 97, in _format_command_help
+    embed.add_field(name="Usage", value=f'`{command.clean_prefix}{signature}`', inline=False)
+AttributeError: 'HybridCommand' object has no attribute 'clean_prefix'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/user/.local/lib/python3.10/site-packages/discord/ext/commands/bot.py", line 1350, in invoke
+    await ctx.command.invoke(ctx)
+  File "/home/user/.local/lib/python3.10/site-packages/discord/ext/commands/core.py", line 1029, in invoke
+    await injected(*ctx.args, **ctx.kwargs)  # type: ignore
+  File "/home/user/.local/lib/python3.10/site-packages/discord/ext/commands/core.py", line 244, in wrapped
+    raise CommandInvokeError(exc) from exc
+discord.ext.commands.errors.CommandInvokeError: Command raised an exception: AttributeError: 'HybridCommand' object has no attribute 'clean_prefix'
+2025-09-04 22:01:11,310 - discord_bot - INFO - Starting bot...
+2025-09-04 22:01:11,829 - discord_bot - ERROR - Failed to log in - please check your bot token in temp_config.py
+2025-09-04 22:07:24,457 - discord_bot - INFO - Starting bot...
+2025-09-04 22:07:29,903 - discord_bot - ERROR - Failed to log in - please check your DISCORD_BOT_TOKEN environment variable
+2025-09-05 08:57:12,591 - discord_bot - INFO - Starting bot...
+2025-09-05 08:57:13,804 - discord_bot - INFO - Loading extensions...
+2025-09-05 08:57:13,827 - discord_bot - ERROR - ❌ Failed to load extension cogs.moderation: Extension 'cogs.moderation' raised an error: ImportError: cannot import name 'EMBED_COLOR' from 'config' (/home/user/Desktop/discord-bot-starter/config/__init__.py)
+Traceback (most recent call last):
+  File "/home/user/.local/lib/python3.10/site-packages/discord/ext/commands/bot.py", line 962, in _load_from_module_spec
+    spec.loader.exec_module(lib)  # type: ignore
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/home/user/Desktop/discord-bot-starter/cogs/moderation.py", line 6, in <module>
+    from config import EMBED_COLOR, ERROR_COLOR, SUCCESS_COLOR, WARNING_COLOR
+ImportError: cannot import name 'EMBED_COLOR' from 'config' (/home/user/Desktop/discord-bot-starter/config/__init__.py)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/user/Desktop/discord-bot-starter/bot.py", line 73, in setup_hook
+    await self.load_extension(extension)
+  File "/home/user/.local/lib/python3.10/site-packages/discord/ext/commands/bot.py", line 1040, in load_extension
+    await self._load_from_module_spec(spec, name)
+  File "/home/user/.local/lib/python3.10/site-packages/discord/ext/commands/bot.py", line 965, in _load_from_module_spec
+    raise errors.ExtensionFailed(key, e) from e
+discord.ext.commands.errors.ExtensionFailed: Extension 'cogs.moderation' raised an error: ImportError: cannot import name 'EMBED_COLOR' from 'config' (/home/user/Desktop/discord-bot-starter/config/__init__.py)
+2025-09-05 08:57:13,833 - discord_bot - ERROR - ❌ Failed to load extension cogs.fun: Extension 'cogs.fun' raised an error: ImportError: cannot import name 'EMBED_COLOR' from 'config' (/home/user/Desktop/discord-bot-starter/config/__init__.py)
+Traceback (most recent call last):
+  File "/home/user/.local/lib/python3.10/site-packages/discord/ext/commands/bot.py", line 962, in _load_from_module_spec
+    spec.loader.exec_module(lib)  # type: ignore
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/home/user/Desktop/discord-bot-starter/cogs/fun.py", line 7, in <module>
+    from config import EMBED_COLOR, ERROR_COLOR, SUCCESS_COLOR, WARNING_COLOR
+ImportError: cannot import name 'EMBED_COLOR' from 'config' (/home/user/Desktop/discord-bot-starter/config/__init__.py)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/user/Desktop/discord-bot-starter/bot.py", line 73, in setup_hook
+    await self.load_extension(extension)
+  File "/home/user/.local/lib/python3.10/site-packages/discord/ext/commands/bot.py", line 1040, in load_extension
+    await self._load_from_module_spec(spec, name)
+  File "/home/user/.local/lib/python3.10/site-packages/discord/ext/commands/bot.py", line 965, in _load_from_module_spec
+    raise errors.ExtensionFailed(key, e) from e
+discord.ext.commands.errors.ExtensionFailed: Extension 'cogs.fun' raised an error: ImportError: cannot import name 'EMBED_COLOR' from 'config' (/home/user/Desktop/discord-bot-starter/config/__init__.py)
+2025-09-05 08:57:13,871 - discord_bot - ERROR - ❌ Failed to load extension cogs.utility: Extension 'cogs.utility' raised an error: ImportError: cannot import name 'EMBED_COLOR' from 'config' (/home/user/Desktop/discord-bot-starter/config/__init__.py)
+Traceback (most recent call last):
+  File "/home/user/.local/lib/python3.10/site-packages/discord/ext/commands/bot.py", line 962, in _load_from_module_spec
+    spec.loader.exec_module(lib)  # type: ignore
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/home/user/Desktop/discord-bot-starter/cogs/utility.py", line 8, in <module>
+    from config import EMBED_COLOR, ERROR_COLOR, SUCCESS_COLOR, WARNING_COLOR
+ImportError: cannot import name 'EMBED_COLOR' from 'config' (/home/user/Desktop/discord-bot-starter/config/__init__.py)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/user/Desktop/discord-bot-starter/bot.py", line 73, in setup_hook
+    await self.load_extension(extension)
+  File "/home/user/.local/lib/python3.10/site-packages/discord/ext/commands/bot.py", line 1040, in load_extension
+    await self._load_from_module_spec(spec, name)
+  File "/home/user/.local/lib/python3.10/site-packages/discord/ext/commands/bot.py", line 965, in _load_from_module_spec
+    raise errors.ExtensionFailed(key, e) from e
+discord.ext.commands.errors.ExtensionFailed: Extension 'cogs.utility' raised an error: ImportError: cannot import name 'EMBED_COLOR' from 'config' (/home/user/Desktop/discord-bot-starter/config/__init__.py)
+2025-09-05 08:57:13,872 - discord_bot - INFO - Syncing application commands...
+2025-09-05 08:57:14,428 - discord_bot - INFO - Synced 0 command(s)
+2025-09-05 08:57:17,625 - discord_bot - INFO - ✅ Logged in as Fort Crimson#1619 (ID: 1349755494033526864)
+2025-09-05 08:57:17,626 - discord_bot - INFO - 📊 Connected to 2 guild(s)
+2025-09-05 08:57:17,627 - discord_bot - INFO - 🚀 Bot is ready!
+2025-09-05 08:58:08,083 - discord_bot - INFO - Starting bot...
+2025-09-05 08:58:08,997 - discord_bot - INFO - Loading extensions...
+2025-09-05 08:58:09,002 - discord_bot - ERROR - ❌ Failed to load extension cogs.utility: Extension 'cogs.utility' raised an error: ImportError: cannot import name 'EMBED_COLOR' from 'config' (/home/user/Desktop/discord-bot-starter/config/__init__.py)
+Traceback (most recent call last):
+  File "/home/user/.local/lib/python3.10/site-packages/discord/ext/commands/bot.py", line 962, in _load_from_module_spec
+    spec.loader.exec_module(lib)  # type: ignore
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/home/user/Desktop/discord-bot-starter/cogs/utility.py", line 8, in <module>
+    from config import EMBED_COLOR, ERROR_COLOR, SUCCESS_COLOR, WARNING_COLOR
+ImportError: cannot import name 'EMBED_COLOR' from 'config' (/home/user/Desktop/discord-bot-starter/config/__init__.py)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/user/Desktop/discord-bot-starter/bot.py", line 73, in setup_hook
+    await self.load_extension(extension)
+  File "/home/user/.local/lib/python3.10/site-packages/discord/ext/commands/bot.py", line 1040, in load_extension
+    await self._load_from_module_spec(spec, name)
+  File "/home/user/.local/lib/python3.10/site-packages/discord/ext/commands/bot.py", line 965, in _load_from_module_spec
+    raise errors.ExtensionFailed(key, e) from e
+discord.ext.commands.errors.ExtensionFailed: Extension 'cogs.utility' raised an error: ImportError: cannot import name 'EMBED_COLOR' from 'config' (/home/user/Desktop/discord-bot-starter/config/__init__.py)
+2025-09-05 08:58:09,008 - discord_bot - ERROR - ❌ Failed to load extension cogs.fun: Extension 'cogs.fun' raised an error: ImportError: cannot import name 'EMBED_COLOR' from 'config' (/home/user/Desktop/discord-bot-starter/config/__init__.py)
+Traceback (most recent call last):
+  File "/home/user/.local/lib/python3.10/site-packages/discord/ext/commands/bot.py", line 962, in _load_from_module_spec
+    spec.loader.exec_module(lib)  # type: ignore
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/home/user/Desktop/discord-bot-starter/cogs/fun.py", line 7, in <module>
+    from config import EMBED_COLOR, ERROR_COLOR, SUCCESS_COLOR, WARNING_COLOR
+ImportError: cannot import name 'EMBED_COLOR' from 'config' (/home/user/Desktop/discord-bot-starter/config/__init__.py)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/user/Desktop/discord-bot-starter/bot.py", line 73, in setup_hook
+    await self.load_extension(extension)
+  File "/home/user/.local/lib/python3.10/site-packages/discord/ext/commands/bot.py", line 1040, in load_extension
+    await self._load_from_module_spec(spec, name)
+  File "/home/user/.local/lib/python3.10/site-packages/discord/ext/commands/bot.py", line 965, in _load_from_module_spec
+    raise errors.ExtensionFailed(key, e) from e
+discord.ext.commands.errors.ExtensionFailed: Extension 'cogs.fun' raised an error: ImportError: cannot import name 'EMBED_COLOR' from 'config' (/home/user/Desktop/discord-bot-starter/config/__init__.py)
+2025-09-05 08:58:09,011 - discord_bot - ERROR - ❌ Failed to load extension cogs.moderation: Extension 'cogs.moderation' raised an error: ImportError: cannot import name 'EMBED_COLOR' from 'config' (/home/user/Desktop/discord-bot-starter/config/__init__.py)
+Traceback (most recent call last):
+  File "/home/user/.local/lib/python3.10/site-packages/discord/ext/commands/bot.py", line 962, in _load_from_module_spec
+    spec.loader.exec_module(lib)  # type: ignore
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/home/user/Desktop/discord-bot-starter/cogs/moderation.py", line 6, in <module>
+    from config import EMBED_COLOR, ERROR_COLOR, SUCCESS_COLOR, WARNING_COLOR
+ImportError: cannot import name 'EMBED_COLOR' from 'config' (/home/user/Desktop/discord-bot-starter/config/__init__.py)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/user/Desktop/discord-bot-starter/bot.py", line 73, in setup_hook
+    await self.load_extension(extension)
+  File "/home/user/.local/lib/python3.10/site-packages/discord/ext/commands/bot.py", line 1040, in load_extension
+    await self._load_from_module_spec(spec, name)
+  File "/home/user/.local/lib/python3.10/site-packages/discord/ext/commands/bot.py", line 965, in _load_from_module_spec
+    raise errors.ExtensionFailed(key, e) from e
+discord.ext.commands.errors.ExtensionFailed: Extension 'cogs.moderation' raised an error: ImportError: cannot import name 'EMBED_COLOR' from 'config' (/home/user/Desktop/discord-bot-starter/config/__init__.py)
+2025-09-05 08:58:09,012 - discord_bot - INFO - Syncing application commands...
+2025-09-05 08:58:09,435 - discord_bot - INFO - Synced 0 command(s)
+2025-09-05 08:58:12,344 - discord_bot - INFO - ✅ Logged in as Fort Crimson#1619 (ID: 1349755494033526864)
+2025-09-05 08:58:12,345 - discord_bot - INFO - 📊 Connected to 2 guild(s)
+2025-09-05 08:58:12,345 - discord_bot - INFO - 🚀 Bot is ready!
+2025-09-05 08:59:14,702 - discord_bot - INFO - Starting bot...
+2025-09-05 08:59:16,420 - discord_bot - INFO - Loading extensions...
+2025-09-05 08:59:16,429 - discord_bot - INFO - ✅ Loaded extension: cogs.moderation
+2025-09-05 08:59:16,441 - discord_bot - INFO - ✅ Loaded extension: cogs.utility
+2025-09-05 08:59:16,444 - discord_bot - INFO - ✅ Loaded extension: cogs.fun
+2025-09-05 08:59:16,444 - discord_bot - INFO - Syncing application commands...
+2025-09-05 08:59:17,152 - discord_bot - INFO - Synced 10 command(s)
+2025-09-05 08:59:20,064 - discord_bot - INFO - ✅ Logged in as Fort Crimson#1619 (ID: 1349755494033526864)
+2025-09-05 08:59:20,065 - discord_bot - INFO - 📊 Connected to 2 guild(s)
+2025-09-05 08:59:20,065 - discord_bot - INFO - 🚀 Bot is ready!
+2025-09-05 09:03:03,068 - discord_bot.utility - ERROR - Unexpected error in help command: name 'EMBED_COLOR' is not defined
+Traceback (most recent call last):
+  File "/home/user/Desktop/discord-bot-starter/cogs/utility.py", line 71, in help_command
+    embed = await self._create_help_embed(ctx, categories)
+  File "/home/user/Desktop/discord-bot-starter/cogs/utility.py", line 96, in _create_help_embed
+    color=EMBED_COLOR
+NameError: name 'EMBED_COLOR' is not defined
+2025-09-05 09:06:42,928 - discord_bot - INFO - Starting bot...
+2025-09-05 09:06:43,823 - discord_bot - INFO - Loading extensions...
+2025-09-05 09:06:43,831 - discord_bot - INFO - ✅ Loaded extension: cogs.moderation
+2025-09-05 09:06:43,834 - discord_bot - INFO - ✅ Loaded extension: cogs.utility
+2025-09-05 09:06:43,837 - discord_bot - INFO - ✅ Loaded extension: cogs.fun
+2025-09-05 09:06:43,837 - discord_bot - INFO - Syncing application commands...
+2025-09-05 09:06:44,328 - discord_bot - INFO - Synced 10 command(s)
+2025-09-05 09:06:47,127 - discord_bot - INFO - ✅ Logged in as Fort Crimson#1619 (ID: 1349755494033526864)
+2025-09-05 09:06:47,127 - discord_bot - INFO - 📊 Connected to 2 guild(s)
+2025-09-05 09:06:47,127 - discord_bot - INFO - 🚀 Bot is ready!
+2025-09-05 09:10:54,022 - discord_bot.utility - ERROR - Unexpected error in help command: name 'EMBED_COLOR' is not defined
+Traceback (most recent call last):
+  File "/home/user/Desktop/discord-bot-starter/cogs/utility.py", line 71, in help_command
+    embed = await self._create_help_embed(ctx, categories)
+  File "/home/user/Desktop/discord-bot-starter/cogs/utility.py", line 96, in _create_help_embed
+    color=Config.EMBED_COLOR
+NameError: name 'EMBED_COLOR' is not defined
+2025-09-05 09:13:07,036 - discord_bot - ERROR - Error in command '8ball': question is a required argument that is missing.
+Traceback (most recent call last):
+  File "/home/user/.local/lib/python3.10/site-packages/discord/ext/commands/bot.py", line 1376, in invoke
+    await ctx.command.invoke(ctx)
+  File "/home/user/.local/lib/python3.10/site-packages/discord/ext/commands/core.py", line 1056, in invoke
+    await self.prepare(ctx)
+  File "/home/user/.local/lib/python3.10/site-packages/discord/ext/commands/core.py", line 973, in prepare
+    await self._parse_arguments(ctx)
+  File "/home/user/.local/lib/python3.10/site-packages/discord/ext/commands/hybrid.py", line 557, in _parse_arguments
+    return await super()._parse_arguments(ctx)
+  File "/home/user/.local/lib/python3.10/site-packages/discord/ext/commands/core.py", line 888, in _parse_arguments
+    kwargs[name] = await self.transform(ctx, param, attachments)
+  File "/home/user/.local/lib/python3.10/site-packages/discord/ext/commands/core.py", line 732, in transform
+    raise MissingRequiredArgument(param)
+discord.ext.commands.errors.MissingRequiredArgument: question is a required argument that is missing.
+2025-09-05 09:19:40,137 - discord_bot - ERROR - Error in command '8ball': Command raised an exception: NameError: name 'EMBED_COLOR' is not defined
+Traceback (most recent call last):
+  File "/home/user/.local/lib/python3.10/site-packages/discord/ext/commands/core.py", line 266, in wrapped
+    ret = await coro(*args, **kwargs)
+  File "/home/user/Desktop/discord-bot-starter/cogs/fun.py", line 60, in eight_ball
+    color=EMBED_COLOR
+NameError: name 'EMBED_COLOR' is not defined
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/user/.local/lib/python3.10/site-packages/discord/ext/commands/bot.py", line 1376, in invoke
+    await ctx.command.invoke(ctx)
+  File "/home/user/.local/lib/python3.10/site-packages/discord/ext/commands/core.py", line 1064, in invoke
+    await injected(*ctx.args, **ctx.kwargs)  # type: ignore
+  File "/home/user/.local/lib/python3.10/site-packages/discord/ext/commands/core.py", line 275, in wrapped
+    raise CommandInvokeError(exc) from exc
+discord.ext.commands.errors.CommandInvokeError: Command raised an exception: NameError: name 'EMBED_COLOR' is not defined
+2025-09-05 09:20:03,692 - discord_bot - ERROR - Error in command 'joke': Command raised an exception: NameError: name 'EMBED_COLOR' is not defined
+Traceback (most recent call last):
+  File "/home/user/.local/lib/python3.10/site-packages/discord/ext/commands/core.py", line 266, in wrapped
+    ret = await coro(*args, **kwargs)
+  File "/home/user/Desktop/discord-bot-starter/cogs/fun.py", line 83, in joke
+    color=EMBED_COLOR
+NameError: name 'EMBED_COLOR' is not defined
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/user/.local/lib/python3.10/site-packages/discord/ext/commands/bot.py", line 1376, in invoke
+    await ctx.command.invoke(ctx)
+  File "/home/user/.local/lib/python3.10/site-packages/discord/ext/commands/core.py", line 1064, in invoke
+    await injected(*ctx.args, **ctx.kwargs)  # type: ignore
+  File "/home/user/.local/lib/python3.10/site-packages/discord/ext/commands/core.py", line 275, in wrapped
+    raise CommandInvokeError(exc) from exc
+discord.ext.commands.errors.CommandInvokeError: Command raised an exception: NameError: name 'EMBED_COLOR' is not defined
+2025-09-05 09:20:24,176 - discord_bot - ERROR - Error in command 'serverinfo': Command raised an exception: AttributeError: 'Guild' object has no attribute 'voice_states'
+Traceback (most recent call last):
+  File "/home/user/.local/lib/python3.10/site-packages/discord/ext/commands/core.py", line 266, in wrapped
+    ret = await coro(*args, **kwargs)
+  File "/home/user/Desktop/discord-bot-starter/cogs/utility.py", line 271, in serverinfo
+    f"🔊 {len(guild.voice_states.keys())} in voice"
+AttributeError: 'Guild' object has no attribute 'voice_states'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/user/.local/lib/python3.10/site-packages/discord/ext/commands/bot.py", line 1376, in invoke
+    await ctx.command.invoke(ctx)
+  File "/home/user/.local/lib/python3.10/site-packages/discord/ext/commands/core.py", line 1064, in invoke
+    await injected(*ctx.args, **ctx.kwargs)  # type: ignore
+  File "/home/user/.local/lib/python3.10/site-packages/discord/ext/commands/core.py", line 275, in wrapped
+    raise CommandInvokeError(exc) from exc
+discord.ext.commands.errors.CommandInvokeError: Command raised an exception: AttributeError: 'Guild' object has no attribute 'voice_states'
+2025-09-05 09:21:21,412 - discord_bot - INFO - Starting bot...
+2025-09-05 09:21:22,639 - discord_bot - INFO - Loading extensions...
+2025-09-05 09:21:22,646 - discord_bot - INFO - ✅ Loaded extension: cogs.fun
+2025-09-05 09:21:22,651 - discord_bot - INFO - ✅ Loaded extension: cogs.moderation
+2025-09-05 09:21:22,655 - discord_bot - INFO - ✅ Loaded extension: cogs.utility
+2025-09-05 09:21:22,655 - discord_bot - INFO - Syncing application commands...
+2025-09-05 09:21:23,257 - discord_bot - INFO - Synced 10 command(s)
+2025-09-05 09:21:26,177 - discord_bot - INFO - ✅ Logged in as Fort Crimson#1619 (ID: 1349755494033526864)
+2025-09-05 09:21:26,177 - discord_bot - INFO - 📊 Connected to 2 guild(s)
+2025-09-05 09:21:26,177 - discord_bot - INFO - 🚀 Bot is ready!
+2025-09-05 09:23:24,766 - discord_bot.moderation - ERROR - Error purging messages: name 'SUCCESS_COLOR' is not defined
+2025-09-05 09:23:24,767 - discord_bot - ERROR - Error in command 'purge': Command raised an exception: NameError: name 'ERROR_COLOR' is not defined
+Traceback (most recent call last):
+  File "/home/user/Desktop/discord-bot-starter/cogs/moderation.py", line 148, in purge
+    color=SUCCESS_COLOR
+NameError: name 'SUCCESS_COLOR' is not defined
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/user/.local/lib/python3.10/site-packages/discord/ext/commands/core.py", line 266, in wrapped
+    ret = await coro(*args, **kwargs)
+  File "/home/user/Desktop/discord-bot-starter/cogs/moderation.py", line 159, in purge
+    color=ERROR_COLOR
+NameError: name 'ERROR_COLOR' is not defined
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/user/.local/lib/python3.10/site-packages/discord/ext/commands/bot.py", line 1376, in invoke
+    await ctx.command.invoke(ctx)
+  File "/home/user/.local/lib/python3.10/site-packages/discord/ext/commands/core.py", line 1064, in invoke
+    await injected(*ctx.args, **ctx.kwargs)  # type: ignore
+  File "/home/user/.local/lib/python3.10/site-packages/discord/ext/commands/core.py", line 275, in wrapped
+    raise CommandInvokeError(exc) from exc
+discord.ext.commands.errors.CommandInvokeError: Command raised an exception: NameError: name 'ERROR_COLOR' is not defined
+2025-09-05 09:26:30,323 - discord_bot - INFO - Starting bot...
+2025-09-05 09:26:31,234 - discord_bot - INFO - Loading extensions...
+2025-09-05 09:26:31,236 - discord_bot - INFO - ✅ Loaded extension: cogs.fun
+2025-09-05 09:26:31,245 - discord_bot - INFO - ✅ Loaded extension: cogs.moderation
+2025-09-05 09:26:31,250 - discord_bot - INFO - ✅ Loaded extension: cogs.utility
+2025-09-05 09:26:31,250 - discord_bot - INFO - Syncing application commands...
+2025-09-05 09:26:31,893 - discord_bot - INFO - Synced 10 command(s)
+2025-09-05 09:26:34,811 - discord_bot - INFO - ✅ Logged in as Fort Crimson#1619 (ID: 1349755494033526864)
+2025-09-05 09:26:34,811 - discord_bot - INFO - 📊 Connected to 2 guild(s)
+2025-09-05 09:26:34,812 - discord_bot - INFO - 🚀 Bot is ready!
+2025-09-05 09:27:29,944 - discord_bot.moderation - INFO - 2 messages were purged by glox.dev
+2025-09-05 09:27:44,904 - discord_bot - ERROR - Error in command 'serverinfo': Command raised an exception: AttributeError: 'Guild' object has no attribute 'voice_states'
+Traceback (most recent call last):
+  File "/home/user/.local/lib/python3.10/site-packages/discord/ext/commands/core.py", line 266, in wrapped
+    ret = await coro(*args, **kwargs)
+  File "/home/user/Desktop/discord-bot-starter/cogs/utility.py", line 271, in serverinfo
+    f"🔊 {len(guild.voice_states.keys())} in voice"
+AttributeError: 'Guild' object has no attribute 'voice_states'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/user/.local/lib/python3.10/site-packages/discord/ext/commands/bot.py", line 1376, in invoke
+    await ctx.command.invoke(ctx)
+  File "/home/user/.local/lib/python3.10/site-packages/discord/ext/commands/core.py", line 1064, in invoke
+    await injected(*ctx.args, **ctx.kwargs)  # type: ignore
+  File "/home/user/.local/lib/python3.10/site-packages/discord/ext/commands/core.py", line 275, in wrapped
+    raise CommandInvokeError(exc) from exc
+discord.ext.commands.errors.CommandInvokeError: Command raised an exception: AttributeError: 'Guild' object has no attribute 'voice_states'
+2025-09-05 09:28:24,082 - discord_bot - INFO - Starting bot...
+2025-09-05 09:28:25,019 - discord_bot - INFO - Loading extensions...
+2025-09-05 09:28:25,032 - discord_bot - INFO - ✅ Loaded extension: cogs.moderation
+2025-09-05 09:28:25,040 - discord_bot - INFO - ✅ Loaded extension: cogs.fun
+2025-09-05 09:28:25,063 - discord_bot - INFO - ✅ Loaded extension: cogs.utility
+2025-09-05 09:28:25,064 - discord_bot - INFO - Syncing application commands...
+2025-09-05 09:28:25,647 - discord_bot - INFO - Synced 10 command(s)
+2025-09-05 09:28:28,729 - discord_bot - INFO - ✅ Logged in as Fort Crimson#1619 (ID: 1349755494033526864)
+2025-09-05 09:28:28,729 - discord_bot - INFO - 📊 Connected to 2 guild(s)
+2025-09-05 09:28:28,730 - discord_bot - INFO - 🚀 Bot is ready!
