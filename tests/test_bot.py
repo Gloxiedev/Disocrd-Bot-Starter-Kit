@@ -17,19 +17,19 @@ async def test_bot_initialization(bot):
 @pytest.mark.asyncio
 async def test_bot_help_command(bot):
     """Test the help command."""
-    # Simulate sending the help command
+
     await dpytest.message("!help")
-    
-    # Check that the bot responded
+
+
     assert dpytest.verify().message().content()
 
 @pytest.mark.asyncio
 async def test_bot_ready_event(bot):
     """Test that the on_ready event works."""
-    # Trigger the on_ready event
+
     await bot.on_ready()
-    
-    # Check that the bot has an uptime attribute
+
+
     assert hasattr(bot, 'uptime')
     assert bot.uptime is not None
 

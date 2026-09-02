@@ -13,22 +13,20 @@ from typing import Optional, Set
 import discord
 from discord.ext import commands
 
-# Load environment variables from .env file if it exists
 from dotenv import load_dotenv
 load_dotenv()
 
-# Import configuration
 from config import Config
 
 class Bot(commands.Bot):
     def __init__(self):
-        # Enable required intents
+
         intents = discord.Intents.default()
         intents.message_content = True
         intents.members = True
         intents.guilds = True
-        
-        # Initialize the bot
+
+
         super().__init__(
             command_prefix=commands.when_mentioned_or(Config.PREFIX),
             intents=intents,
@@ -36,26 +34,26 @@ class Bot(commands.Bot):
             activity=discord.Game(name=Config.STATUS_MESSAGE),
             status=discord.Status.online
         )
-        
-        # Initialize attributes
+
+
         self.initial_extensions: Set[str] = Config.EXTENSIONS
         self.embed_color = Config.DEFAULT_EMBED_COLOR
-        
-        # Configure logging
+
+
         self.logger = self.setup_logging()
-        
+
     def setup_logging(self) -> logging.Logger:
         """Configure logging for the bot."""
         os.makedirs(os.path.dirname(Config.LOG_FILE), exist_ok=True)
-        
+
         logger = logging.getLogger('discord_bot')
         logger.setLevel(getattr(logging, Config.LOG_LEVEL))
-        
-        # Console handler
+
+
         console_handler = logging.StreamHandler(sys.stdout)
         console_handler.setFormatter(logging.Formatter(Config.LOG_FORMAT))
-        
-        # File handler with rotation
+
+
         file_handler = logging.handlers.RotatingFileHandler(
             filename=Config.LOG_FILE,
             encoding='utf-8',
@@ -63,13 +61,13 @@ class Bot(commands.Bot):
             backupCount=Config.LOG_BACKUP_COUNT
         )
         file_handler.setFormatter(logging.Formatter(Config.LOG_FORMAT))
-        
-        # Add handlers
+
+
         logger.addHandler(console_handler)
         logger.addHandler(file_handler)
-        
+
         return logger
-    
+
     async def setup_hook(self) -> None:
         """Load extensions and prepare the bot."""
         self.logger.info('Loading extensions...')
@@ -79,8 +77,8 @@ class Bot(commands.Bot):
                 self.logger.info(f'✅ Loaded extension: {extension}')
             except Exception as e:
                 self.logger.error(f'❌ Failed to load extension {extension}: {e}', exc_info=True)
-        
-        # Sync application commands
+
+
         self.logger.info('Syncing application commands...')
         synced = await self.tree.sync()
         self.logger.info(f'Synced {len(synced)} command(s)')
@@ -89,12 +87,12 @@ class Bot(commands.Bot):
         """Called when the bot is ready."""
         if not hasattr(self, 'uptime'):
             self.uptime = discord.utils.utcnow()
-            
+
         self.logger.info(f'✅ Logged in as {self.user} (ID: {self.user.id})')
         self.logger.info(f'📊 Connected to {len(self.guilds)} guild(s)')
         self.logger.info('🚀 Bot is ready!')
-        
-        # Update presence
+
+
         activity = discord.Activity(
             type=discord.ActivityType.playing,
             name=STATUS_MESSAGE
@@ -105,9 +103,9 @@ class Bot(commands.Bot):
         """Handle command errors."""
         if isinstance(exception, commands.CommandNotFound):
             return
-            
+
         self.logger.error(f"Error in command '{context.command}': {exception}", exc_info=exception)
-        
+
         if isinstance(exception, commands.MissingPermissions):
             await context.send("❌ You don't have permission to use this command!")
         elif isinstance(exception, commands.BotMissingPermissions):
@@ -119,15 +117,15 @@ class Bot(commands.Bot):
 
 async def main() -> None:
     """Main entry point for the bot."""
-    # Initialize the bot first to get logging
+
     bot = Bot()
-    
+
     try:
-        # Validate configuration
+
         if not Config.validate():
             bot.logger.error("Invalid configuration. Please check your environment variables.")
             sys.exit(1)
-        
+
         bot.logger.info("Starting bot...")
         await bot.start(Config.TOKEN)
     except discord.LoginFailure:

@@ -30,12 +30,12 @@ setup(
     ],
     python_requires=">=3.8",
     install_requires=[
-        line.strip() for line in open("requirements.txt").readlines() 
+        line.strip() for line in open("requirements.txt").readlines()
         if line.strip() and not line.startswith("#")
     ],
     extras_require={
         "dev": [
-            line.strip() for line in open("requirements-dev.txt").readlines() 
+            line.strip() for line in open("requirements-dev.txt").readlines()
             if line.strip() and not line.startswith("#") and not line.startswith("-r")
         ],
     },

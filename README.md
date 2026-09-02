@@ -23,7 +23,7 @@ A production-ready Discord bot template with modern Python features, best practi
    git clone https://github.com/Gloxiedev/discord-bot-starter.git
    cd discord-bot-starter
    ```
-   
+
    > ⚠️ **Note**: Replace `Gloxiedev` with your GitHub username if you forked this repository.
 
 2. **Set up a virtual environment** (recommended)
@@ -112,7 +112,7 @@ from discord.ext import commands
 
 class Example(commands.Cog):
     """Example cog with sample commands."""
-    
+
     def __init__(self, bot):
         self.bot = bot
         self.logger = bot.logger.getChild("example")

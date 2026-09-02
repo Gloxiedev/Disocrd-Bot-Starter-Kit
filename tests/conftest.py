@@ -11,34 +11,33 @@ import discord
 import discord.ext.test as dpytest
 from bot import Bot
 
-# Configure test environment
 os.environ["TESTING"] = "True"
 
 @pytest.fixture
 def bot(event_loop):
     """Fixture that creates a bot instance for testing."""
-    # Configure test bot
+
     intents = discord.Intents.default()
     intents.message_content = True
-    
-    # Create bot instance
+
+
     bot = Bot()
     bot.loop = event_loop
-    
-    # Configure for testing
+
+
     dpytest.configure(bot)
-    
+
     yield bot
-    
-    # Cleanup
+
+
     dpytest.cleanup()
 
 @pytest.fixture(autouse=True)
 def setup_cleanup():
     """Cleanup after each test."""
-    # Setup
+
     yield
-    # Teardown
+
     dpytest.empty_queue()
 
 @pytest.fixture(scope="session")

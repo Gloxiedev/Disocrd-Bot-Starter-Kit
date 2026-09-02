@@ -12,11 +12,11 @@ from config import Config
 
 class Moderation(commands.Cog):
     """Moderation commands for the bot."""
-    
+
     def __init__(self, bot: commands.Bot):
         self.bot = bot
         self.logger = bot.logger.getChild("moderation")
-    
+
     @commands.hybrid_command(name="kick", description="Kick a member from the server.")
     @commands.has_permissions(kick_members=True)
     @app_commands.describe(
@@ -32,7 +32,7 @@ class Moderation(commands.Cog):
                 color=Config.ERROR_COLOR
             )
             return await ctx.send(embed=embed)
-            
+
         if member.top_role >= ctx.author.top_role and ctx.author != ctx.guild.owner:
             embed = discord.Embed(
                 title="❌ Error",
@@ -40,10 +40,10 @@ class Moderation(commands.Cog):
                 color=Config.ERROR_COLOR
             )
             return await ctx.send(embed=embed)
-        
+
         try:
             await member.kick(reason=f"{ctx.author} (ID: {ctx.author.id}): {reason}")
-            
+
             embed = discord.Embed(
                 title="✅ Member Kicked",
                 description=f"{member.mention} has been kicked from the server.",
@@ -51,10 +51,10 @@ class Moderation(commands.Cog):
             )
             embed.add_field(name="Reason", value=reason, inline=False)
             embed.add_field(name="Moderator", value=ctx.author.mention, inline=False)
-            
+
             await ctx.send(embed=embed)
             self.logger.info(f"{member} was kicked by {ctx.author} for: {reason}")
-            
+
         except discord.Forbidden:
             embed = discord.Embed(
                 title="❌ Error",
@@ -70,7 +70,7 @@ class Moderation(commands.Cog):
                 color=Config.ERROR_COLOR
             )
             await ctx.send(embed=embed)
-    
+
     @commands.hybrid_command(name="ban", description="Ban a member from the server.")
     @commands.has_permissions(ban_members=True)
     @app_commands.describe(
@@ -86,7 +86,7 @@ class Moderation(commands.Cog):
                 color=Config.ERROR_COLOR
             )
             return await ctx.send(embed=embed)
-            
+
         if member.top_role >= ctx.author.top_role and ctx.author != ctx.guild.owner:
             embed = discord.Embed(
                 title="❌ Error",
@@ -94,10 +94,10 @@ class Moderation(commands.Cog):
                 color=Config.ERROR_COLOR
             )
             return await ctx.send(embed=embed)
-        
+
         try:
             await member.ban(reason=f"{ctx.author} (ID: {ctx.author.id}): {reason}", delete_message_days=0)
-            
+
             embed = discord.Embed(
                 title="✅ Member Banned",
                 description=f"{member.mention} has been banned from the server.",
@@ -105,10 +105,10 @@ class Moderation(commands.Cog):
             )
             embed.add_field(name="Reason", value=reason, inline=False)
             embed.add_field(name="Moderator", value=ctx.author.mention, inline=False)
-            
+
             await ctx.send(embed=embed)
             self.logger.info(f"{member} was banned by {ctx.author} for: {reason}")
-            
+
         except discord.Forbidden:
             embed = discord.Embed(
                 title="❌ Error",
@@ -124,7 +124,7 @@ class Moderation(commands.Cog):
                 color=Config.ERROR_COLOR
             )
             await ctx.send(embed=embed)
-    
+
     @commands.hybrid_command(name="purge", description="Delete a number of messages.")
     @commands.has_permissions(manage_messages=True)
     @app_commands.describe(
@@ -140,10 +140,10 @@ class Moderation(commands.Cog):
                 color=Config.ERROR_COLOR
             )
             return await ctx.send(embed=embed, ephemeral=True)
-        
+
         def check(msg):
             return member is None or msg.author == member
-        
+
         try:
             deleted = await ctx.channel.purge(limit=amount + 1, check=check)
             message = await ctx.send(
@@ -155,7 +155,7 @@ class Moderation(commands.Cog):
             )
             await message.delete(delay=5)
             self.logger.info(f"{len(deleted) - 1} messages were purged by {ctx.author}")
-            
+
         except Exception as e:
             self.logger.error(f"Error purging messages: {e}")
             embed = discord.Embed(
