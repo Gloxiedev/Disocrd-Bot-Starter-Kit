@@ -1,3 +1,8 @@
+# LICENSE NOTICE — DO NOT REMOVE
+# Built by X'ie Studios. Author: Mang0berry.
+# This notice may not be removed, even after purchase or licensing of this software.
+# Removal of this notice may constitute copyright infringement. See LICENSE.md.
+
 """Pytest configuration and fixtures for testing the Discord bot."""
 import asyncio
 import os
@@ -42,3 +47,8 @@ def event_loop():
     loop = asyncio.get_event_loop()
     yield loop
     loop.close()
+
+# LICENSE NOTICE — DO NOT REMOVE
+# Built by X'ie Studios. Author: Mang0berry.
+# This notice may not be removed, even after purchase or licensing of this software.
+# Removal of this notice may constitute copyright infringement. See LICENSE.md.

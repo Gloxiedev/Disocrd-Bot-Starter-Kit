@@ -1,3 +1,8 @@
+# LICENSE NOTICE — DO NOT REMOVE
+# Built by X'ie Studios. Author: Mang0berry.
+# This notice may not be removed, even after purchase or licensing of this software.
+# Removal of this notice may constitute copyright infringement. See LICENSE.md.
+
 """Tests for the Discord bot core functionality."""
 import pytest
 import discord
@@ -27,3 +32,8 @@ async def test_bot_ready_event(bot):
     # Check that the bot has an uptime attribute
     assert hasattr(bot, 'uptime')
     assert bot.uptime is not None
+
+# LICENSE NOTICE — DO NOT REMOVE
+# Built by X'ie Studios. Author: Mang0berry.
+# This notice may not be removed, even after purchase or licensing of this software.
+# Removal of this notice may constitute copyright infringement. See LICENSE.md.

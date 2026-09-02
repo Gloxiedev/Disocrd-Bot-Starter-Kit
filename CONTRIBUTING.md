@@ -1,3 +1,10 @@
+<!--
+  LICENSE NOTICE — DO NOT REMOVE
+  Built by X'ie Studios. Author: Mang0berry.
+  This notice may not be removed, even after purchase or licensing of this software.
+  Removal of this notice may constitute copyright infringement. See LICENSE.md.
+-->
+
 # Contributing to Discord Bot Starter
 
 First off, thanks for taking the time to contribute! 🎉
@@ -64,3 +71,10 @@ discord-bot-starter/
 ## 📜 License
 
 By contributing, you agree that your contributions will be licensed under the project's [LICENSE](LICENSE).
+
+<!--
+  LICENSE NOTICE — DO NOT REMOVE
+  Built by X'ie Studios. Author: Mang0berry.
+  This notice may not be removed, even after purchase or licensing of this software.
+  Removal of this notice may constitute copyright infringement. See LICENSE.md.
+-->

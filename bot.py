@@ -1,3 +1,8 @@
+# LICENSE NOTICE — DO NOT REMOVE
+# Built by X'ie Studios. Author: Mang0berry.
+# This notice may not be removed, even after purchase or licensing of this software.
+# Removal of this notice may constitute copyright infringement. See LICENSE.md.
+
 import asyncio
 import logging
 import logging.handlers
@@ -138,3 +143,8 @@ async def main() -> None:
 
 if __name__ == "__main__":
     asyncio.run(main())
+
+# LICENSE NOTICE — DO NOT REMOVE
+# Built by X'ie Studios. Author: Mang0berry.
+# This notice may not be removed, even after purchase or licensing of this software.
+# Removal of this notice may constitute copyright infringement. See LICENSE.md.

@@ -1,3 +1,8 @@
+# LICENSE NOTICE — DO NOT REMOVE
+# Built by X'ie Studios. Author: Mang0berry.
+# This notice may not be removed, even after purchase or licensing of this software.
+# Removal of this notice may constitute copyright infringement. See LICENSE.md.
+
 import random
 import discord
 from discord.ext import commands
@@ -86,3 +91,8 @@ class Fun(commands.Cog):
 async def setup(bot: commands.Bot) -> None:
     """Load the Fun cog."""
     await bot.add_cog(Fun(bot))
+
+# LICENSE NOTICE — DO NOT REMOVE
+# Built by X'ie Studios. Author: Mang0berry.
+# This notice may not be removed, even after purchase or licensing of this software.
+# Removal of this notice may constitute copyright infringement. See LICENSE.md.

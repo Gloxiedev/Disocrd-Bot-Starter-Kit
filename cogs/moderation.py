@@ -1,3 +1,8 @@
+# LICENSE NOTICE — DO NOT REMOVE
+# Built by X'ie Studios. Author: Mang0berry.
+# This notice may not be removed, even after purchase or licensing of this software.
+# Removal of this notice may constitute copyright infringement. See LICENSE.md.
+
 import discord
 from discord.ext import commands
 from discord import app_commands
@@ -163,3 +168,8 @@ class Moderation(commands.Cog):
 async def setup(bot: commands.Bot) -> None:
     """Load the Moderation cog."""
     await bot.add_cog(Moderation(bot))
+
+# LICENSE NOTICE — DO NOT REMOVE
+# Built by X'ie Studios. Author: Mang0berry.
+# This notice may not be removed, even after purchase or licensing of this software.
+# Removal of this notice may constitute copyright infringement. See LICENSE.md.
